@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Akshay P Benjamin 👋
 
-<!--
-**akshaypan/akshaypan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI & Machine Learning Engineer | Full Stack Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech CSE (Artificial Intelligence)
+📅 Expected Graduation: 2027
+📍 Kerala, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- Python
+- Django
+- React.js
+- Machine Learning
+- Deep Learning
+- Artificial Intelligence
+- MySQL
+- Git & GitHub
+- HTML, CSS, Bootstrap
+
+### Featured Projects
+
+#### Decentralized Privacy-Aware Federated Learning Framework
+- Federated Learning
+- Differential Privacy
+- Blockchain Integration
+- Secure Multi-Party Computation
+
+#### React Web Applications
+- Responsive User Interfaces
+- REST API Integration
+- Component-Based Architecture
+
+#### Django Web Applications
+- Authentication & Authorization
+- CRUD Operations
+- Database Management
+
+### Certifications
+
+- Python Fundamentals – Infosys
+- Introduction to Database Systems – NPTEL
+- AI: Concepts and Techniques – NPTEL
+- React Development – Logixspace
+
+### Connect With Me
+
+LinkedIn:
+www.linkedin.com/in/akshay-benjamin-45b929292
+
+Email:
+akshaybenjamin7@gmail.com
+
+### Career Interests
+
+- Software Engineering
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Full Stack Development
