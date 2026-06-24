@@ -1,6 +1,6 @@
 # Hi, I'm Akshay P Benjamin 👋
 
-## AI & Machine Learning Engineer | Full Stack Developer
+## AI & Machine Learning Engineer | Python Programmer | Python Django Developer
 
 🎓 B.Tech CSE (Artificial Intelligence)
 📅 Expected Graduation: 2027
